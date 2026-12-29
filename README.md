@@ -8,6 +8,9 @@ Explore raycast chambers in first person and blast strange creatures and spore p
 
 **Play it:** https://raycast-menagerie.vercel.app
 
+
+![raycast-menagerie Architecture](docs/architecture.svg)
+
 ## Features
 - **Software raycaster** — DDA grid traversal, distance-shaded walls,
   exit door rendered in green, ceiling/floor gradient sky.
