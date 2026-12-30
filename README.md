@@ -8,29 +8,7 @@ Explore raycast chambers in first person and blast strange creatures and spore p
 
 **Play it:** https://raycast-menagerie.vercel.app
 
-![raycast-menagerie Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, fx.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["makeTex, stone, door, ensureTextures"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Raycast Menagerie](docs/screenshot.jpg)
 
 ## Features
 - **Software raycaster** — DDA grid traversal, distance-shaded walls,
